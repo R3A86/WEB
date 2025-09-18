@@ -1,0 +1,44 @@
+$primary-color: #11f3c9;
+$text-color: #666;
+$button-bg: #1f0555;
+$button-hover: #005a9e;
+$font-stack: Arial, sans-serif;
+$bg-color: #f2f2f2;
+
+body {
+  font-family: $font-stack;
+  background-color: $bg-color;
+  text-align: center;
+  padding: 50px;
+}
+
+h1 {
+  color: $primary-color;
+}
+
+p {
+  color: $text-color;
+}
+
+.boton {
+  background-color: $button-bg;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $button-hover;
+  }
+}
+
+.cuadro-texto {
+  margin: 10px auto;
+  padding: 10px;
+  max-width: 600px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  color: #333;
+}
